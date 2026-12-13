@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="YouTube Uploader">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF2D95"/>
+      <stop offset="0.5" stop-color="#8A2BE2"/>
+      <stop offset="1" stop-color="#00E5CC"/>
+    </linearGradient>
+  </defs>
+  <!-- fondo redondeado con degradado exótico -->
+  <rect x="2" y="2" width="116" height="116" rx="30" fill="url(#bg)"/>
+  <!-- órbita (toque exótico) -->
+  <ellipse cx="60" cy="62" rx="40" ry="16" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="3" transform="rotate(-25 60 62)"/>
+  <!-- astro de acento -->
+  <circle cx="92" cy="30" r="7" fill="#FFE66D"/>
+  <!-- marca de subida: triángulo ascendente + base -->
+  <path d="M60 34 L82 64 H64 V82 H56 V64 H38 Z" fill="#ffffff" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="40" y="90" width="40" height="8" rx="4" fill="#ffffff"/>
+</svg>

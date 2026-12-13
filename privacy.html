@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>YouTube Uploader — Política de privacidad</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{color-scheme:light dark}
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6;max-width:720px;margin:0 auto;padding:2.5rem 1.25rem;color:#1f2328;background:#fff}
+  @media(prefers-color-scheme:dark){body{color:#e6e6e6;background:#121212}}
+  h1{font-size:1.7rem;margin:0 0 .25rem}
+  .sub{color:#6b7280;margin:0 0 2rem}
+  h2{font-size:1.15rem;margin:1.8rem 0 .4rem}
+  a{color:#2563eb}
+  footer{margin-top:3rem;font-size:.85rem;color:#6b7280;border-top:1px solid #8883;padding-top:1rem}
+</style>
+</head>
+<body>
+  <h1>Política de privacidad</h1>
+  <p class="sub">YouTube Uploader — herramienta de uso personal · <a href="index.html">Inicio</a></p>
+
+  <h2>Resumen</h2>
+  <p>YouTube Uploader es una aplicación de línea de comandos que se ejecuta en el ordenador del propietario para subir vídeos a sus propios canales de YouTube. <strong>No recopila, almacena, vende ni comparte datos personales con terceros.</strong></p>
+
+  <h2>Datos que se manejan</h2>
+  <ul>
+    <li><strong>Credenciales de Google (OAuth):</strong> el usuario autoriza la aplicación con su propia cuenta de Google. El token de acceso resultante se guarda <em>únicamente en el ordenador del usuario</em> y se utiliza solo para subir vídeos a sus canales.</li>
+    <li><strong>Contenido subido:</strong> los vídeos y sus metadatos (título, descripción) se envían directamente a YouTube a través de la API oficial, bajo la cuenta del propio usuario.</li>
+    <li>No se usan servidores propios ni servicios de terceros intermediarios. No hay analítica ni seguimiento.</li>
+  </ul>
+
+  <h2>Permisos de la API de YouTube</h2>
+  <p>La aplicación solicita únicamente el permiso necesario para subir vídeos a los canales del propio usuario (<code>youtube.upload</code>). No lee ni modifica datos de otras cuentas.</p>
+
+  <h2>Conservación y eliminación</h2>
+  <p>El token se guarda localmente y el usuario puede revocarlo en cualquier momento desde la configuración de seguridad de su cuenta de Google, o borrando el archivo de token de su ordenador.</p>
+
+  <h2>Contacto</h2>
+  <p>Para cualquier consulta sobre esta herramienta de uso personal, contacta con su desarrollador.</p>
+
+  <footer>
+    Última actualización: diciembre de 2026. Herramienta de uso personal; página informativa sin recopilación de datos.
+  </footer>
+</body>
+</html>
