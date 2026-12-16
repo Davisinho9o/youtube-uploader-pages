@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Social Studio">
+  <rect x="2" y="2" width="116" height="116" rx="28" fill="#4F46E5"/>
+  <!-- glifo universal de "compartir": tres nodos conectados -->
+  <line x1="46" y1="60" x2="78" y2="38" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <line x1="46" y1="60" x2="78" y2="82" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="42" cy="60" r="11" fill="#ffffff"/>
+  <circle cx="82" cy="36" r="11" fill="#ffffff"/>
+  <circle cx="82" cy="84" r="11" fill="#ffffff"/>
+</svg>
